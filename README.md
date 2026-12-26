@@ -12,11 +12,9 @@
 
 该仓库是基于公开语料的个人可复现工程，不是华为官方产品，不含华为内部代码或数据。
 
-### [Cross-Domain CTR](https://github.com/g18042663173-a11y/cross-domain-ctr)
+### [doc-agent](https://github.com/g18042663173-a11y/doc-agent)
 
-跨域广告 CTR 预估实验框架：SENet / FM / DCN-M 特征交叉，信息流与广告双域兴趣 Attention，Symmetric InfoNCE 表征对齐。公开训练与评估代码；**不含**竞赛原始 CSV 与 checkpoint。
-
-离线冻结口径：相较 Baseline，AUC **+2.18%**，GAUC **+1.49%**。
+企业文档生成 Agent：材料 → IR → 可编辑 Word/PPT。含 `toolkit/`（Skill + WPF + IR 门禁）与 `mvp/`（FastAPI + React 本地工作台）两套交付；默认 stub 模型，不依赖外部密钥。
 
 ### [问题工单经验知识库](https://github.com/g18042663173-a11y/issue-ticket-kb)
 
@@ -24,9 +22,13 @@
 
 仓库不包含真实工单、数据库、密钥、`.env` 或大型安装包。工程实现主要借助 Coding Agent；本人负责需求定义、方案取舍、结果验收与交付边界。
 
-### [doc-agent](https://github.com/g18042663173-a11y/doc-agent)
+### [Cross-Domain Ads CTR](https://github.com/g18042663173-a11y/cross-domain-ads-ctr)
 
-企业文档生成 Agent：材料 → IR → 可编辑 Word/PPT。含 `toolkit/`（Skill + WPF + IR 门禁）与 `mvp/`（FastAPI + React 本地工作台）两套交付；默认 stub 模型，不依赖外部密钥。
+跨域广告点击率预估。模型结合结构化特征、信息流兴趣和广告点击历史，使用 SENet / FM / DCN-M 做特征交叉，用 Symmetric InfoNCE 对齐双域表征。
+
+[查看架构图](https://github.com/g18042663173-a11y/cross-domain-ads-ctr/blob/main/project_architecture.svg) · [用合成数据运行两个模型](https://github.com/g18042663173-a11y/cross-domain-ads-ctr#快速开始)
+
+[历史离线实验](https://github.com/g18042663173-a11y/cross-domain-ctr/blob/66d029d37a534c8176b5e7fa858e56a9645da475/README.md)记录了相较 Baseline 的 AUC **+2.18%**、GAUC **+1.49%**。公开样本用于验证训练与评估流程，复核这些指标需要原始竞赛数据。
 
 ## 课题参与说明
 
